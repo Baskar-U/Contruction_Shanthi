@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Shanthi Construction"
+version = "1.0.0"
+id = "artifacts/shanthi-construction"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22153
+
+[services.development]
+run = "pnpm --filter @workspace/shanthi-construction run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/shanthi-construction", "run", "build" ]
+publicDir = "artifacts/shanthi-construction/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22153"
+BASE_PATH = "/"

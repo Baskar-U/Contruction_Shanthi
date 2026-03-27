@@ -1,0 +1,273 @@
+You are a senior UI/UX designer and full-stack developer.
+
+Build a premium, modern, and professional website for:
+
+Shanthi Construction
+
+
+-----------------------------------
+
+🎯 GOAL:
+
+Create a strong and trustworthy civil construction website that:
+
+- Builds credibility instantly
+- Showcases complete construction solutions
+- Highlights expertise (builder + planner + designer)
+- Generates leads (calls & project enquiries)
+
+Focus on:
+- Trust & reliability
+- Technical expertise
+- End-to-end services
+- Clean professional branding
+
+
+-----------------------------------
+
+🎨 DESIGN STYLE:
+
+Theme:
+- Engineering + construction + modern professional
+
+Color Palette:
+- Primary: Deep blue (#0A2540)
+- Accent: Construction orange (#F97316)
+- Secondary: White / light grey
+- Optional: Steel grey tones
+
+UI Feel:
+- Strong & structured
+- Professional
+- Clean & minimal
+- Engineering-focused
+
+
+-----------------------------------
+
+🖼️ VISUAL DESIGN:
+
+- Real construction & site images
+- Blueprint / planning visuals
+- Before & after renovation shots
+- Clean card sections
+- Minimal icons
+
+NO:
+- Flashy UI
+- Overuse of colors
+
+
+-----------------------------------
+
+📄 PAGES:
+
+Home | About | Services | Projects | Testimonials | Contact
+
+
+-----------------------------------
+
+🏠 HOME PAGE:
+
+1. HERO SECTION:
+
+- Background: Construction site / modern building
+- Title:
+  “Complete Construction Solutions – From Planning to Execution”
+
+- Subtitle:
+  “Trusted Civil Engineering & Construction Services in Chennai”
+
+- CTA:
+  - “Get Free Quote”
+  - “Call Now”
+
+- Subtle fade animation
+
+
+-----------------------------------
+
+2. TRUST SECTION:
+
+Highlight:
+
+- 4.9 ⭐ Customer Rating
+- End-to-End Services
+- Experienced Team
+- Serving Perungudi & Chennai
+
+-----------------------------------
+
+3. SERVICES OVERVIEW:
+
+Card layout:
+
+- Building Construction
+- Architectural Planning
+- Interior Design
+- Renovation Work
+- Waterproofing Solutions
+
+Hover:
+- lift + shadow
+
+-----------------------------------
+
+4. WHY CHOOSE US:
+
+- Complete project handling
+- Quality workmanship
+- Affordable pricing
+- On-time delivery
+
+-----------------------------------
+
+5. PROJECTS SECTION:
+
+- Grid layout
+- Real project images
+- Before / after visuals
+
+-----------------------------------
+
+6. TESTIMONIALS:
+
+- Real client feedback
+
+Example:
+- “Best in all civil work, highly recommended”
+
+Simple clean layout or slider
+
+
+-----------------------------------
+
+7. CTA SECTION:
+
+“Planning Your Construction Project?”
+
+Buttons:
+- “Request Quote”
+- “Call Now”
+
+-----------------------------------
+
+📘 ABOUT PAGE:
+
+Content:
+
+“Shanthi Construction is a trusted civil engineering and construction company offering complete solutions including planning, design, construction, renovation, and waterproofing. With a focus on quality and customer satisfaction, the company delivers reliable and cost-effective building solutions.”
+
+Add:
+- Experience
+- Team expertise
+- Work philosophy
+
+-----------------------------------
+
+🛠️ SERVICES PAGE:
+
+Detailed sections:
+
+1. Building Construction  
+2. Architectural Planning  
+3. Interior Design  
+4. Renovation Work  
+5. Waterproofing  
+
+Each:
+- Description
+- Benefits
+
+-----------------------------------
+
+🏗️ PROJECTS PAGE:
+
+- Gallery grid
+- Real work photos
+- Clean minimal layout
+
+-----------------------------------
+
+💬 TESTIMONIALS PAGE:
+
+- Customer reviews
+- Ratings
+- Simple layout
+
+-----------------------------------
+
+📞 CONTACT PAGE:
+
+Address:
+Perungudi, Chennai – 600096
+
+Include:
+
+- Call button
+- WhatsApp button
+- Google Map
+- Enquiry form
+
+Fields:
+- Name
+- Phone
+- Location
+- Requirement
+
+-----------------------------------
+
+✨ ANIMATIONS:
+
+- Smooth scroll
+- Subtle hover effects
+- Minimal transitions
+
+-----------------------------------
+
+📱 RESPONSIVE:
+
+- Mobile-first design
+- Easy call & enquiry buttons
+
+-----------------------------------
+
+⚙️ TECH STACK:
+
+Frontend:
+- Next.js + Tailwind CSS
+
+Animations:
+- Framer Motion
+
+-----------------------------------
+
+💡 EXTRA FEATURES:
+
+- Sticky navbar
+- Floating WhatsApp button
+- Quick “Get Quote” form
+- Click-to-call feature
+- Google Maps integration
+
+-----------------------------------
+
+⚠️ IMPORTANT:
+
+- Maintain strong professional tone
+- Highlight full-service capability
+- Keep design clean and structured
+- Focus on trust & technical expertise
+
+-----------------------------------
+
+🎯 FINAL GOAL:
+
+Make users feel:
+
+- “This company can handle my entire project”
+- “They are professional and reliable”
+- “I should contact them now”
+
+Drive action:
+👉 Call or request a quote immediately

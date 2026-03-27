@@ -1,0 +1,14 @@
+packages:
+  "framer-motion": "For page transitions and scroll-triggered animations"
+  "react-hook-form": "For handling the contact form state"
+  "@hookform/resolvers": "For validating the contact form with Zod"
+  "zod": "For contact form schema validation"
+
+images:
+  - path: "artifacts/shanthi-construction/public/images/logo-mark.png"
+    description: "Minimal geometric logo mark for a construction company, combining an abstract building shape and a letter S, solid deep navy blue on transparent background, professional and sharp"
+    aspect_ratio: "1:1"
+
+notes:
+  - Contact form is client-side only and displays a success message upon submission
+  - Using Unsplash and Picsum for placeholder photography as requested
